@@ -39,13 +39,6 @@ Null安全なSQL文字列エスケープを提供。
 会社コードからConnection StringとスキーマNameを動的に解決する設計。  
 言語コードに応じたSQL Server Language設定を付加。
 
-## 面接話術
-
-> 「大規模ERPの共通ライブラリを担当し、SQL WHERE句を流暢なAPIで構築する  
-> WherePhraseBuilderや、CSRF対策のTokenManagerを実装しました。  
-> 多会社・多言語対応が必要なエンタープライズ環境で、  
-> 保守性と安全性を両立した設計を経験しました。」
-
 ## 保留コードファイル一覧
 
 | ファイル | 内容 |
